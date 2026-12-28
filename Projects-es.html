@@ -35,11 +35,22 @@
 .proy .beca:hover strong,.proy summary:hover strong{text-decoration:underline}
 @media(max-width:960px){.proy .split,.proy .grid{grid-template-columns:1fr}.proy .campo article{border:0;padding:0}.proy .fotos{order:2}.proy .msca img{max-height:360px}.proy .texto{max-width:55%}}
 @media(max-width:720px){.proy .panorama img{position:static;width:100%;height:auto;display:block;mask-image:linear-gradient(black 65%,transparent)}.proy .panorama:after{display:none}.proy .texto{max-width:none;padding:0 0 46px}.proy summary,.proy .beca{grid-template-columns:1fr auto;gap:4px}.proy summary:after,.proy .beca:after{grid-column:2;grid-row:1/3}.proy .fotos{order:0}.proy .card img{aspect-ratio:1.7}}
-</style></head>
+</style><style id="portada-interior">
+/* La altura y la imagen siguen las reglas comunes de .hero.banner. */
+@media (min-width:721px){
+  main > .hero.banner:first-child .copy{width:85%;max-width:940px;padding:18px 0}
+  main > .hero.banner:first-child .kicker{margin-bottom:10px}
+  main > .hero.banner:first-child h1{font-size:clamp(38px,4.7vw,70px);max-width:none;margin-bottom:14px}
+  main > .hero.banner:first-child .copy p{font-size:clamp(16px,1.64vw,22px);line-height:1.4;max-width:100%;margin:0;text-shadow:0 1px 4px #052737}
+  main > .hero.banner:first-child .buttons{margin-top:20px}
+  main > .hero.banner:first-child:after{background:linear-gradient(90deg,#052737f6 0%,#052737cc 35%,#05273780 70%,#05273722)}
+}
+</style>
+</head>
 <body><a class="skip" href="#contenido">Saltar al contenido</a><header class="site-header"><div class="wrap header-inner"><a href="index-es.html" class="logo" aria-label="Reef Life Survey Europe, inicio"><img class="" src="images/rls-es/logo.png" alt="Reef Life Survey Europe" fetchpriority=high decoding="async"></a><nav class="nav" aria-label="Navegación principal"><a href="Methods-es.html">Qué hacemos</a><a href="Projects-es.html" aria-current="page">Proyectos</a><a href="Research-es.html">Investigación e impacto</a><a href="Team-es.html">Equipo</a><a href="Species-es.html">Guía de especies</a><a href="About-es.html">Asociación</a><a href="Contact-es.html" class="contact">Contacto</a></nav><details class="mobile-menu"><summary>Menú</summary><nav class="nav" aria-label="Navegación principal"><a href="Methods-es.html">Qué hacemos</a><a href="Projects-es.html" aria-current="page">Proyectos</a><a href="Research-es.html">Investigación e impacto</a><a href="Team-es.html">Equipo</a><a href="Species-es.html">Guía de especies</a><a href="About-es.html">Asociación</a><a href="Contact-es.html" class="contact">Contacto</a></nav></details><div class="languages"><a href="https://www.reeflifesurveyeurope.com/Projects.html" lang="en" hreflang="en" aria-label="English">EN</a><span aria-hidden="true">|</span><strong aria-current="true">ES</strong></div></div></header><main id="contenido" class="proy">
-<section class="panorama dark"><img src="images/rls-es/proyectos-arrecife.webp" alt="Arrecife de coral con peces" decoding="async" fetchpriority="high"><div class="wrap"><div class="texto">
+<section class="hero banner"><img class="hero-image" style="object-position:center 67%" src="images/rls-es/proyectos-arrecife.webp" alt="Arrecife de coral con peces" decoding="async" fetchpriority="high"><div class="wrap"><div class="copy">
 <span class="kicker">Investigación y conservación</span><h1>Proyectos</h1>
-<p>Somos un equipo de científicos marinos. Colaboramos con universidades y entidades locales para estudiar la biodiversidad marina alrededor del mundo</p><a class="btn" href="Contact-es.html">Contacta con el equipo →</a></div></div></section>
+<p>Somos un equipo de científicos marinos. Colaboramos con universidades y entidades locales para estudiar la biodiversidad marina alrededor del mundo</p><div class="buttons"><a class="btn" href="Contact-es.html">Contacta con el equipo →</a></div></div></div></section>
 <section class="section"><div class="wrap split"><div class="fotos"><img src="images/rls-es/proyectos-inbiomar-censo.webp" alt="Buceador con una tablilla de registro" decoding="async" loading="lazy"><img src="images/rls-es/proyectos-inbiomar-gorgonias.webp" alt="Transecto entre gorgonias" decoding="async" loading="lazy"><img src="images/rls-es/proyectos-inbiomar-ermitano.webp" alt="Cangrejo ermitaño sobre una rama cubierta de algas" decoding="async" loading="lazy"></div>
 <div><span class="kicker">Mar de Alborán · Cinco ediciones</span><h2>INBIOMAR</h2>
 <p>Nuestro equipo codirige el programa con el Club Ánfora de Actividades Subacuáticas. Estudiamos los mismos enclaves a lo largo del tiempo para conocer cómo cambia su biodiversidad.</p>
